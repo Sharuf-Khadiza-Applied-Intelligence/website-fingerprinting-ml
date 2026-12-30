@@ -3,8 +3,7 @@
 This folder preserves the complete Python export of the original collaborative
 Google Colab project. The original notebook-location URL has been omitted
 from the public archival copy; executable statements and experimental logic
-have not been changed. Original comments and project notes, including
-references to group input, are retained for context. Verify contributor
+have not been changed. Original technical comments and project notes are retained for context, with personal names and group identifiers anonymized. Verify contributor
 attribution and publication permissions before publicly distributing this
 archive.
 
