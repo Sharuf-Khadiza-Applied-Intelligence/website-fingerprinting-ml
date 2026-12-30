@@ -94,3 +94,14 @@ results are provided to document the research. Reproduction
 of the original experimental results requires authorized
 access to the dataset. No raw network traffic data or packet
 sequences are distributed through this repository.
+
+## Original Exploratory Analysis
+
+The complete original Python analysis is preserved in
+[original_analysis/](original_analysis/).
+
+The archive documents the original exploratory experiments,
+while the modular implementation in `src/` provides a
+more consistent evaluation framework. See the archival
+documentation for methodological limitations and dataset
+access restrictions.
