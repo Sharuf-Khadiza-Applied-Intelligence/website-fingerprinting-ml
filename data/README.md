@@ -27,3 +27,13 @@ features must be numeric; do not add extra identifiers or unreviewed fields.
 Missing predictors are imputed using training medians; missing labels are
 rejected. A stratified holdout and three-fold training CV require sufficient
 observations for each class.
+
+## Access Restrictions
+
+The dataset used in this study is not publicly available
+and is therefore excluded from this repository. The source
+code, experimental methodology, and reported evaluation
+results are provided to document the research. Reproduction
+of the original experimental results requires authorized
+access to the dataset. No raw network traffic data or packet
+sequences are distributed through this repository.

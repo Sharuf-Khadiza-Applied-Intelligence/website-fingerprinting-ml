@@ -84,3 +84,13 @@ division is documented separately from the original research contributions.
 The original export identifies a group project: confirm all contributors
 and any publication permissions before making this repository public.
 No code or dataset license is assumed.
+
+## Data Availability
+
+The dataset used in this study is not publicly available
+and is therefore excluded from this repository. The source
+code, experimental methodology, and reported evaluation
+results are provided to document the research. Reproduction
+of the original experimental results requires authorized
+access to the dataset. No raw network traffic data or packet
+sequences are distributed through this repository.

@@ -290,3 +290,13 @@ attribution requirements.
 Panchenko, A., et al. (2016). *Website Fingerprinting at Internet Scale*.
 Network and Distributed System Security Symposium (NDSS).
 https://www.comsys.rwth-aachen.de/fileadmin/papers/2016/2016-panchenko-ndss-fingerprinting.pdf
+
+## Data Availability
+
+The dataset used in this study is not publicly available
+and is therefore excluded from this repository. The source
+code, experimental methodology, and reported evaluation
+results are provided to document the research. Reproduction
+of the original experimental results requires authorized
+access to the dataset. No raw network traffic data or packet
+sequences are distributed through this repository.
