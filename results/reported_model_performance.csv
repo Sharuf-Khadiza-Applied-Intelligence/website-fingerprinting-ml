@@ -1,0 +1,8 @@
+model,accuracy,weighted_precision,weighted_recall,weighted_f1,split_note,status
+SVM tuned (RBF C=10),0.747,0.782,0.747,0.743,original main split seed 42,reported_not_reproduced
+KNN with PCA (k=3 Manhattan),0.646,0.704,0.646,0.644,original PCA split seed 0,reported_not_reproduced
+KNN (k=3 Euclidean),0.645,0.700,0.645,0.643,original PCA split seed 0,reported_not_reproduced
+KNN tuned (k=5),0.614,0.662,0.614,0.606,original main split seed 42,reported_not_reproduced
+SVM default (RBF C=1),0.544,0.578,0.544,0.520,original main split seed 42,reported_not_reproduced
+Random Forest tuned (100 trees depth 10),0.488,0.476,0.488,0.449,original main split seed 42,reported_not_reproduced
+Random Forest (three features),0.204,,,,original 60/20/20 split seed 42,reported_not_reproduced
