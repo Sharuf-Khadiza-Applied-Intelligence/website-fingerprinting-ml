@@ -96,6 +96,10 @@ Several packet-size features exhibit skewed or potentially multimodal distributi
 
 Standardization transforms features to comparable numerical scales while preserving their underlying distributional shapes. This preprocessing step is particularly important for distance-based algorithms such as KNN and SVM, where differences in feature magnitude can disproportionately influence model behavior.
 
+![Four feature distributions before and after standardization](images/original_feature_distributions.png)
+
+*Figure 1. Original notebook output showing four training-feature distributions before scaling (top) and after scaling (bottom). Standardization changes their scale, while the skewness and secondary peaks remain visible.*
+
 ### 5.3 Relationship Between Packet Size and Variability
 
 The relationship between average absolute packet size and overall packet-size standard deviation exhibits a nonlinear pattern.
@@ -105,6 +109,10 @@ Observations with intermediate average packet sizes tend to exhibit greater vari
 One possible explanation is that intermediate averages result from a mixture of smaller and larger packets, whereas extreme averages reflect more homogeneous packet-size distributions.
 
 This observation suggests that nonlinear models may be useful for capturing relationships within network traffic data.
+
+![Average packet size versus overall standard deviation](images/original_size_vs_spread.png)
+
+*Figure 2. Original descriptive scatter plot of average absolute packet size and overall standard deviation. The relationship is nonlinear; several observations lie above the main pattern. The plot is descriptive and does not establish causality.*
 
 ## 6. Experimental Methodology
 
@@ -190,11 +198,15 @@ The tuned SVM achieved the highest reported accuracy, precision, recall, and F1-
 
 Given the approximately 1,000 website classes, these findings suggest that statistical network traffic representations contain substantial information associated with website identity.
 
-The reported numerical results are derived from the original exploratory analysis and have not yet been independently reproduced on the restricted dataset. The original written report specifies 2,954 correct predictions out of 3,957, which rounds to 74.7%; the final comment in the original Python export states 74.6%. This discrepancy remains unresolved pending access to the original run outputs. The table retains the written report's rounded values.
+The reported numerical results are derived from the original exploratory analysis and have not yet been independently reproduced on the restricted dataset. The supplied original notebook's saved grid-search output confirms an accuracy of 0.7465 (74.65%), weighted precision of 0.7823, weighted recall of 0.7465, and weighted F1 of 0.7430 for the tuned SVM. The original written report specifies 2,954 correct predictions out of 3,957, consistent with the saved rounded accuracy and approximately 74.7% to one decimal place; the final exploratory code comment states 74.6%. The table follows the written report's rounding. Verification of saved outputs is not independent reproduction.
+
+![Original notebook bar chart comparing the three tuned model families](images/original_model_comparison.png)
+
+*Figure 3. Original notebook's saved model-comparison chart, with tuned KNN (0.6141), Random Forest (0.4880), and SVM (0.7465). These are historical held-out results, not a fresh run.*
 
 ![Historical model accuracy comparison (reported results, not independently reproduced)](images/reported_model_comparison.png)
 
-*Historical model comparison visualized from the reported values; the underlying model configurations and splits differ. The figure is not evidence of a new run.*
+*Figure 4. Expanded historical model comparison visualized from the reported values; the underlying model configurations and splits differ. The figure is not evidence of a new run.*
 
 ### 7.2 Support Vector Machine
 
@@ -243,6 +255,18 @@ The comparable classification performance suggests that substantial dimensionali
 However, the distance metric also changed from Euclidean to Manhattan distance. Consequently, the independent contribution of PCA cannot be isolated from this experiment.
 
 The original report describes considerable overlap in the two-dimensional PCA visualization. Colors represent ranges of website labels, not individual websites, so visual overlap alone cannot establish class separability. Higher-dimensional representations may be useful for capturing the discriminatory information present in network traffic.
+
+![Training observations before PCA, first two standardized features](images/original_before_pca.png)
+
+*Figure 5. Original notebook's training observations plotted using the first two standardized features (absolute and negative average packet size). Colors represent ranges of website IDs rather than 1,000 distinct class colors.*
+
+![Training observations after PCA](images/original_scaled_pca.png)
+
+*Figure 6. Original two-component PCA of standardized training features. The substantial overlap illustrates the limitations of a two-dimensional visualization. This visualization is distinct from the 21-component classification experiment.*
+
+![Exploratory PCA view using unscaled training features](images/original_unscaled_pca.png)
+
+*Figure 7. Additional original PCA plot from a later comparison cell using the unscaled training matrix. Because scaling and feature magnitudes affect PCA, this projection should not be treated as directly equivalent to Figure 6.*
 
 ### 7.5 Random Forest
 
@@ -427,7 +451,7 @@ The runner generates fresh results, figures, and metadata in `outputs/`, which i
 
 ### Figures
 
-The original Python export contains plotting instructions, not saved figure outputs. The historical model comparison image is included above. The original distribution, packet-size/spread, and PCA figures have not been supplied; they should only be added from approved original notebook outputs or clearly identified fresh runs. No missing historical figures have been invented.
+The original notebook was subsequently supplied with saved outputs. Six original plots have been retrieved directly without rerunning the analysis; the two unreliable preliminary evaluation plots were excluded. The historical comparison chart previously generated from the report remains labeled separately. A disclosure-reviewed [original Jupyter notebook](original_analysis/Website_fingerprint_Analysis.ipynb) preserves the original code, selected aggregate outputs, and six figures while omitting raw record displays, class-level confusion counts, individual predictions, private metadata, and unreliable preliminary results. Scatter plots depict individual observations and all retained outputs require confirmation of permission to publish. No dataset has been distributed or independently analyzed during repository preparation.
 
 ## 14. References
 
